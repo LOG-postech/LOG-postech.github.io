@@ -3,6 +3,7 @@
             var detail = document.getElementById(button.getAttribute('aria-controls'));
             var isOpen = button.getAttribute('aria-expanded') === 'true';
             button.setAttribute('aria-expanded', String(!isOpen));
+            button.querySelector('.fold-label').textContent = isOpen ? 'more' : 'less';
             if (detail) {
                 detail.classList.toggle('open', !isOpen);
             }

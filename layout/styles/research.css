@@ -60,80 +60,106 @@
         }
 
         .fold-caret {
-            font-size: 0.85em;
-            transition: transform 0.15s ease;
+            border-bottom: 1.5px solid currentColor;
+            border-right: 1.5px solid currentColor;
+            display: inline-block;
+            height: 6px;
+            margin-left: 1px;
+            transform: translateY(-2px) rotate(45deg);
+            transition: transform 0.2s ease;
+            width: 6px;
         }
 
         .fold-trigger[aria-expanded="true"] .fold-caret {
-            transform: rotate(90deg);
+            transform: translateY(1px) rotate(-135deg);
         }
 
+        .section { --cat: var(--color-primary); }
+        .section:has(.red)    { --cat: var(--cat-compression); }
+        .section:has(.green)  { --cat: var(--cat-distributed); }
+        .section:has(.blue)   { --cat: var(--cat-applications); }
+        .section:has(.orange) { --cat: var(--cat-optimization); }
+
         .fold-detail {
-            border-left: 2px solid var(--rule-color);
             color: var(--color-body);
-            display: none;
+            display: grid;
             font-size: 0.9em;
+            grid-template-rows: 0fr;
             line-height: 1.68;
-            margin-top: 10px;
-            padding-left: 12px;
+            opacity: 0;
+            transition: grid-template-rows 0.28s ease, opacity 0.2s ease, margin 0.28s ease;
+            visibility: hidden;
         }
 
         .fold-detail.open {
-            display: block;
+            grid-template-rows: 1fr;
+            margin-top: var(--heading-gap);
+            opacity: 1;
+            visibility: visible;
+        }
+
+        .fold-inner {
+            counter-reset: fold-item;
+            min-height: 0;
+            overflow: hidden;
         }
 
         .fold-item {
-            margin-bottom: 9px;
+            border-top: 1px dashed var(--rule-color);
+            counter-increment: fold-item;
+            padding: 12px 0 12px 34px;
+            position: relative;
         }
 
         .fold-item:last-child {
-            margin-bottom: 0;
+            border-bottom: 1px dashed var(--rule-color);
+        }
+
+        .fold-item::before {
+            color: var(--cat);
+            content: counter(fold-item, decimal-leading-zero);
+            font-family: 'EB Garamond', Georgia, serif;
+            font-size: 1.35em;
+            left: 0;
+            line-height: 1.2;
+            position: absolute;
+            top: 12px;
         }
 
         .fold-item-title {
+            align-items: baseline;
             color: var(--color-heading);
-            display: block;
+            display: flex;
+            flex-wrap: wrap;
             font-weight: 600;
+            gap: 6px 10px;
             margin-bottom: 2px;
         }
 
         .paper-tag {
-            color: var(--color-muted);
-            font-size: 0.82em;
-            font-weight: 400;
+            display: inline-flex;
+            flex-wrap: wrap;
+            gap: 4px;
         }
 
         .paper-tag a {
-            color: inherit;
+            background: #f3f5f9;
+            border-radius: 999px;
+            color: #4b5563;
+            font-size: 0.8em;
             font-weight: 500;
-            position: relative;
+            line-height: 1.6;
+            padding: 2px 9px;
             text-decoration: none;
-            transition: color 0.15s ease;
-        }
-
-        .paper-tag a::after {
-            border-bottom: 1px dotted currentColor;
-            bottom: -2px;
-            content: "";
-            left: 0;
-            position: absolute;
-            transform: scaleX(0);
-            transform-origin: left;
-            transition: transform 0.18s ease;
-            width: 100%;
+            transition: background-color 0.15s ease, color 0.15s ease;
         }
 
         .paper-tag a:hover,
-        .paper-tag a:focus {
+        .paper-tag a:focus-visible {
+            background: #e8edf8;
             color: var(--color-primary);
             outline: none;
             text-decoration: none;
-        }
-
-        .paper-tag a:hover::after,
-        .paper-tag a:focus::after {
-            transform: scaleX(1);
-            transition-duration: 0s;
         }
 
         .section {
