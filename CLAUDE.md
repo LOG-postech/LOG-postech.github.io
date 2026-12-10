@@ -170,7 +170,7 @@ reference it via `var(...)` instead of literal pixel values.
 | `--heading-gap` | `14px` | space **below** a section heading |
 | `--para-gap` | `14px` | space between stacked paragraphs |
 | `--footer-gap` / `--footer-pad-top` | `52px` / `20px` | footer offset + padding |
-| `--footer-logo-gap` / `--footer-logo-h` | `14px` / `28px` | footer logo row |
+| `--footer-logo-gap` / `--footer-logo-h` | `14px` / `34px` | footer logo row |
 | `--text-body` / `--leading-body` | `0.93em` / `1.85` | body text size + line height |
 | `--rule-color` | `#e2e6f0` | header/footer hairlines |
 
