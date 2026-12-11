@@ -15,6 +15,11 @@
 #                             #   [text](@paperkey) links a paper, [text](https://...) any page,
 #                             #   @tag names a lab member (data/members/members.yaml)
 
+42:
+  date: "2026-12"
+  text: >-
+    🏆 @minkyoungsong and @sungbinshin have received research grants from the Taejae Research Foundation.
+
 41:
   date: "2026-11"
   text: >-
