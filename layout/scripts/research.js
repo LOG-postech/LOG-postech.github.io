@@ -1,15 +1,3 @@
-    document.querySelectorAll('.fold-trigger').forEach(function(button) {
-        button.addEventListener('click', function() {
-            var detail = document.getElementById(button.getAttribute('aria-controls'));
-            var isOpen = button.getAttribute('aria-expanded') === 'true';
-            button.setAttribute('aria-expanded', String(!isOpen));
-            button.querySelector('.fold-label').textContent = isOpen ? 'more' : 'less';
-            if (detail) {
-                detail.classList.toggle('open', !isOpen);
-            }
-        });
-    });
-
     function applyConditionalResearchWrap() {
         var sections = Array.prototype.filter.call(document.querySelectorAll('.section'), function(section) {
             return section.querySelector('img') && section.querySelector('.section-text p');

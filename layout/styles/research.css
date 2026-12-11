@@ -27,53 +27,6 @@
             margin-bottom: 0;
         }
 
-        .fold-trigger {
-            align-items: baseline;
-            background: none;
-            border: none;
-            color: var(--color-muted);
-            cursor: pointer;
-            display: inline-flex;
-            font-size: 0.82em;
-            font-weight: 500;
-            gap: 6px;
-            margin-left: 4px;
-            padding: 0;
-        }
-
-        .fold-trigger:hover {
-            color: var(--color-primary);
-        }
-
-        .fold-trigger:hover .fold-label {
-            text-decoration: underline;
-            text-underline-offset: 3px;
-        }
-
-        .fold-trigger:focus {
-            outline: none;
-        }
-
-        .fold-trigger:focus-visible {
-            outline: 1px solid currentColor;
-            outline-offset: 3px;
-        }
-
-        .fold-caret {
-            border-bottom: 1.5px solid currentColor;
-            border-right: 1.5px solid currentColor;
-            display: inline-block;
-            height: 6px;
-            margin-left: 1px;
-            transform: translateY(-2px) rotate(45deg);
-            transition: transform 0.2s ease;
-            width: 6px;
-        }
-
-        .fold-trigger[aria-expanded="true"] .fold-caret {
-            transform: translateY(1px) rotate(-135deg);
-        }
-
         .section { --cat: var(--color-primary); }
         .section:has(.red)    { --cat: var(--cat-compression); }
         .section:has(.green)  { --cat: var(--cat-distributed); }
@@ -82,26 +35,13 @@
 
         .fold-detail {
             color: var(--color-body);
-            display: grid;
             font-size: 0.9em;
-            grid-template-rows: 0fr;
             line-height: 1.68;
-            opacity: 0;
-            transition: grid-template-rows 0.28s ease, opacity 0.2s ease, margin 0.28s ease;
-            visibility: hidden;
-        }
-
-        .fold-detail.open {
-            grid-template-rows: 1fr;
             margin-top: var(--heading-gap);
-            opacity: 1;
-            visibility: visible;
         }
 
         .fold-inner {
             counter-reset: fold-item;
-            min-height: 0;
-            overflow: hidden;
         }
 
         .fold-item {
