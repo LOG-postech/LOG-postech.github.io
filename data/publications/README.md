@@ -31,7 +31,7 @@ chosen.
 | `year` | text | Required. Decides the year heading. |
 | `oral` / `spotlight` | true/false | Adds a highlighted `(Oral)` / `(Spotlight)` after the venue. |
 | `also` | text | Another venue of the same paper: `ICLR 2023 Workshop on ...`. |
-| `award` | text | Shown highlighted at the end: `CKAIA 2026 Best Paper Award`. |
+| `award` | text | Shown highlighted at the end: `CKAIA 2026 Best Paper Award`. An award of the paper's own venue, written without a year (`Best Paper Award`), joins the Oral/Spotlight note instead: `(Oral, Best Paper Award)`. |
 | `is_preprint` | true/false | Listed under **Preprint**, above the years. |
 | `is_previous` | true/false | Listed under **Previous**, below the years (work before the lab). |
 | `spaced_links` | true/false | Space between this paper's links (see note below). |

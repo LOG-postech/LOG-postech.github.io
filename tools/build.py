@@ -457,14 +457,22 @@ def flag(value, where, name):
 
 
 def venue_line(p):
-    """venue (Oral); also; award  — the award highlighted, as on the page."""
+    """venue (Oral); also; award  — the award highlighted, as on the page.
+    An award from the same venue (no year in its text, e.g. `Best Paper Award`)
+    joins the Oral/Spotlight note: venue (Oral, Best Paper Award). One naming
+    another venue (`KCC 2026 ... Award`) stays separate after a semicolon."""
     line = str(escape(p["venue"]))
+    award = p.get("award")
     if p["oral"] or p["spotlight"]:
-        line += ' <span class="spotlight">(%s)</span>' % ("Oral" if p["oral"] else "Spotlight")
+        note = "Oral" if p["oral"] else "Spotlight"
+        if award and not p.get("also") and not re.search(r"\b(19|20)\d\d\b", award):
+            note += ", " + str(escape(award))
+            award = None
+        line += ' <span class="spotlight">(%s)</span>' % note
     if p.get("also"):
         line += "; " + str(escape(p["also"]))
-    if p.get("award"):
-        line += '; <span class="spotlight">%s</span>' % escape(p["award"])
+    if award:
+        line += '; <span class="spotlight">%s</span>' % escape(award)
     return Markup(line)
 
 
