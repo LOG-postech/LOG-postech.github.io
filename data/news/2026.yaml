@@ -15,6 +15,12 @@
 #                             #   [text](@paperkey) links a paper, [text](https://...) any page,
 #                             #   @tag names a lab member (data/members/members.yaml)
 
+43:
+  date: "2026-12"
+  text: >-
+    🏆 Our [paper](@kim26seedflood) on decentralized training has received the Best Paper Award at the
+    NeurIPS 2026 Workshop on Collaborative, Open, and Decentralized Training of Foundation Models.
+
 42:
   date: "2026-12"
   text: >-
@@ -70,7 +76,7 @@
     🎓 Our [paper](@kim26seedflood) on decentralized training has been accepted to NeurIPS
     2026 Workshop on Collaborative, Open, and Decentralized Training of Foundation
     Models, selected as an oral presentation. In this work, we introduce a novel
-    decentralized LLM fine-tuning framework that achieves extreme communiation
+    decentralized LLM fine-tuning framework that achieves extreme communication
     efficiency and global consensus.
 
 34:
