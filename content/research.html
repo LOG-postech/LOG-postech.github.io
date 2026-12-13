@@ -12,25 +12,22 @@
     <img class="icon-round" src="research_focus/opt-distributed.svg?v=9" alt="Distributed Optimization">
     <div class="section-text">
         <p>
-            The shift toward massive-scale models has made distributed training essential for workloads that no single machine can support.
-            From an optimization perspective, the key challenge is maintaining efficiency while managing the overhead of communication between devices.
-            Our research develops robust algorithms for decentralized and high-latency training environments.
+            As models grow beyond what any single machine can train, distributed training has become a necessity rather than an option.
+            Yet spreading the work across devices creates new bottlenecks: devices must exchange large amounts of information, wait on one another, and often run at very different speeds.
+            We study these challenges from an optimization perspective, developing algorithms that stay efficient, and provably convergent, when communication is expensive, synchronization is costly, and hardware is far from uniform.
         </p>
-        <div class="fold-detail">
-            <div class="fold-inner">
-                <div class="fold-item">
-                    <span class="fold-item-title">Communication-Efficient Training <span class="paper-tag"><a href="https://arxiv.org/abs/2602.18181" target="_blank" rel="noopener">NeurIPS '26 WS</a></span></span>
-                    We design methods that reduce the heavy data-sharing requirements of distributed training through information compression, reduced synchronization, and zeroth-order optimization.
-                </div>
-                <div class="fold-item">
-                    <span class="fold-item-title">Asynchronous Training <span class="paper-tag"><a href="https://arxiv.org/abs/2611.11238" target="_blank" rel="noopener">NeurIPS '26</a><a href="https://arxiv.org/abs/2602.03515" target="_blank" rel="noopener">ICML '26</a></span></span>
-                    We create algorithms that allow devices to work independently and reduce waiting time, with a focus on correcting errors caused by slightly outdated information.
-                </div>
-                <div class="fold-item">
-                    <span class="fold-item-title">Device-Heterogeneous Training</span>
-                    We develop adaptive strategies for imbalanced computational resources across devices, aiming for consistent global convergence despite variations in hardware performance.
-                </div>
-            </div>
+        <div class="focus-more">
+            <p class="focus-lead">Questions we are currently exploring include:</p>
+            <ul class="focus-questions">
+                <li><span class="focus-q">How little do devices need to communicate?</span> Compression, infrequent synchronization, and zeroth-order methods that drastically shrink what must be exchanged.</li>
+                <li><span class="focus-q">How can devices stop waiting for each other?</span> Asynchronous algorithms that remain stable despite stale gradients and parameters.</li>
+                <li><span class="focus-q">How should training adapt when devices differ?</span> Strategies that balance heterogeneous compute while keeping global convergence on track.</li>
+            </ul>
+            <p class="selected-work">Selected work:
+                <a href="https://www.arxiv.org/abs/2602.03515v2" target="_blank" rel="noopener">Basis Rotation</a>,
+                <a href="https://arxiv.org/abs/2611.11238" target="_blank" rel="noopener">FRESCO</a>,
+                <a href="https://arxiv.org/abs/2602.18181" target="_blank" rel="noopener">SeedFlood</a>
+            </p>
         </div>
     </div>
 </div>
