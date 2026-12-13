@@ -11,7 +11,7 @@
             margin-top: var(--section-gap);
             margin-bottom: var(--section-gap);
             padding-bottom: var(--heading-gap);
-            border-bottom: 1px solid var(--rule-color);
+            border-bottom: 1px dashed var(--rule-color);
         }
 
         h2:first-of-type {
