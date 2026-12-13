@@ -1,30 +1,9 @@
-<h2>Research Focus</h2>
+<p class="research-intro">
+    We focus on making large AI models fast to train and efficient to run.
+    <span class="green">Distributed Optimization</span> trains them efficiently across many devices,
+    and <span class="red">Model Optimization</span> makes the models themselves smaller and faster.
+</p>
 <div class="focus-grid">
-
-<!-- ===== Model Optimization ===== -->
-<div class="section">
-    <div class="area-title red">Model Optimization</div>
-    <img src="research_focus/opt-compression.svg?v=8" alt="Model Optimization">
-    <div class="section-text">
-        <p>
-            As AI models become larger and more computationally demanding, compression is essential for making them practical and sustainable.
-            We develop optimization methods that reduce training and inference costs while preserving model performance.
-            Our work focuses on extreme compression across the AI model lifecycle.
-        </p>
-        <div class="fold-detail">
-            <div class="fold-inner">
-                <div class="fold-item">
-                    <span class="fold-item-title">Extreme Sparsity <span class="paper-tag"><a href="https://arxiv.org/abs/2609.06557" target="_blank" rel="noopener">EMNLP '26</a><a href="https://arxiv.org/abs/2510.01650" target="_blank" rel="noopener">ICLR '26</a><a href="https://arxiv.org/abs/2506.06866" target="_blank" rel="noopener">ICML '25 Spotlight</a><a href="https://arxiv.org/abs/2406.15524" target="_blank" rel="noopener">EMNLP '24</a></span></span>
-                    We push the limits of LLM sparsity through advanced optimization frameworks such as ADMM, aiming for robust generalization even at extreme compression levels.
-                </div>
-                <div class="fold-item">
-                    <span class="fold-item-title">Joint Compression <span class="paper-tag"><a href="https://arxiv.org/abs/2610.02241" target="_blank" rel="noopener">arXiv '26</a></span></span>
-                    We develop unified frameworks that integrate pruning, quantization, and distillation to reduce error accumulation and preserve core model capabilities, including reasoning, in highly compressed states.
-                </div>
-            </div>
-        </div>
-    </div>
-</div>
 
 <!-- ===== Distributed Optimization ===== -->
 <div class="section">
@@ -49,6 +28,31 @@
                 <div class="fold-item">
                     <span class="fold-item-title">Device-Heterogeneous Training</span>
                     We develop adaptive strategies for imbalanced computational resources across devices, aiming for consistent global convergence despite variations in hardware performance.
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+<!-- ===== Model Optimization ===== -->
+<div class="section">
+    <div class="area-title red">Model Optimization</div>
+    <img src="research_focus/opt-compression.svg?v=8" alt="Model Optimization">
+    <div class="section-text">
+        <p>
+            As AI models become larger and more computationally demanding, compression is essential for making them practical and sustainable.
+            We develop optimization methods that reduce training and inference costs while preserving model performance.
+            Our work focuses on extreme compression across the AI model lifecycle.
+        </p>
+        <div class="fold-detail">
+            <div class="fold-inner">
+                <div class="fold-item">
+                    <span class="fold-item-title">Extreme Sparsity <span class="paper-tag"><a href="https://arxiv.org/abs/2609.06557" target="_blank" rel="noopener">EMNLP '26</a><a href="https://arxiv.org/abs/2510.01650" target="_blank" rel="noopener">ICLR '26</a><a href="https://arxiv.org/abs/2506.06866" target="_blank" rel="noopener">ICML '25 Spotlight</a><a href="https://arxiv.org/abs/2406.15524" target="_blank" rel="noopener">EMNLP '24</a></span></span>
+                    We push the limits of LLM sparsity through advanced optimization frameworks such as ADMM, aiming for robust generalization even at extreme compression levels.
+                </div>
+                <div class="fold-item">
+                    <span class="fold-item-title">Joint Compression <span class="paper-tag"><a href="https://arxiv.org/abs/2610.02241" target="_blank" rel="noopener">arXiv '26</a></span></span>
+                    We develop unified frameworks that integrate pruning, quantization, and distillation to reduce error accumulation and preserve core model capabilities, including reasoning, in highly compressed states.
                 </div>
             </div>
         </div>

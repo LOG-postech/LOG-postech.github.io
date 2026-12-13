@@ -1,25 +1,10 @@
         a { color: var(--color-primary); text-decoration: none; }
         a:hover { text-decoration: underline; }
 
-        h2 {
-            font-family: 'Inter', system-ui, sans-serif;
-            font-size: 1.20em;
-            font-weight: 700;
-            letter-spacing: 0.01em;
-            text-transform: none;
-            color: var(--color-heading);
-            margin-top: var(--section-gap);
+        .research-intro {
             margin-bottom: var(--section-gap);
             padding-bottom: var(--heading-gap);
             border-bottom: 1px dashed var(--rule-color);
-        }
-
-        h2:first-of-type {
-            margin-top: 0;
-        }
-
-        .research-intro {
-            margin-bottom: 26px;
         }
 
         p {
