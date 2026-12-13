@@ -100,7 +100,7 @@
             display: grid;
             grid-template-columns: repeat(2, minmax(0, 1fr));
             align-items: start;
-            column-gap: var(--section-gap);
+            column-gap: var(--heading-gap);
         }
 
         /* Each card's title, icon, text and details sit on rows shared with
