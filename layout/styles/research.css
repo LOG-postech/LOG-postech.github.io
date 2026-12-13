@@ -47,10 +47,6 @@
             position: relative;
         }
 
-        .fold-item:last-child {
-            border-bottom: 1px dashed var(--rule-color);
-        }
-
         .fold-item::before {
             color: var(--cat);
             content: counter(fold-item, decimal-leading-zero);
@@ -114,6 +110,10 @@
             grid-row: span 4;
             grid-template-rows: subgrid;
             row-gap: 0;
+            padding: 22px 22px 8px;
+            background: color-mix(in srgb, var(--cat) 4%, #fff);
+            border: 1px solid color-mix(in srgb, var(--cat) 18%, #fff);
+            border-radius: 10px;
         }
 
         .section-text {
@@ -122,6 +122,7 @@
 
         .section img {
             display: block;
+            background: #fff;
             width: 200px;
             max-width: 100%;
             height: auto;
@@ -150,8 +151,8 @@
                 grid-template-columns: minmax(0, 1fr);
             }
 
-            .section + .section .area-title {
-                margin-top: var(--section-gap);
+            .section + .section {
+                margin-top: var(--heading-gap);
             }
         }
 
