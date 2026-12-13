@@ -110,7 +110,7 @@
             grid-row: span 4;
             grid-template-rows: subgrid;
             row-gap: 0;
-            padding: 22px 16px 8px;
+            padding: 22px 22px 8px;
             background: color-mix(in srgb, var(--cat) 4%, #fff);
             border: 1px solid color-mix(in srgb, var(--cat) 18%, #fff);
             border-radius: 10px;
