@@ -11,7 +11,7 @@
         }
 
         .research-intro {
-            margin-bottom: var(--section-gap);
+            margin-bottom: var(--heading-gap);
             padding-bottom: var(--heading-gap);
             border-bottom: 1px dashed var(--rule-color);
         }
