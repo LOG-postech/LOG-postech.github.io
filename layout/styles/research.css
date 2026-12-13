@@ -102,22 +102,19 @@
             text-decoration: none;
         }
 
-        .section {
+        /* Research areas as cards: icon, then title, text and details.
+           Two side by side; one column on narrow screens. */
+        .focus-grid {
             display: grid;
-            grid-template-columns: auto minmax(0, 1fr);
+            grid-template-columns: repeat(2, minmax(0, 1fr));
             align-items: start;
-            column-gap: 22px;
-            row-gap: 10px;
-            margin-bottom: 40px;
-        }
-
-        .section .section-text {
-            min-width: 0;
+            gap: var(--section-gap);
         }
 
         .section img {
-            width: 165px;
-            max-width: none;
+            display: block;
+            width: 200px;
+            max-width: 100%;
             height: auto;
             aspect-ratio: 1 / 1;
             box-sizing: border-box;
@@ -125,6 +122,7 @@
             object-fit: contain;
             border: 1.5px solid var(--img-border);
             border-radius: 6px;
+            margin-bottom: var(--heading-gap);
         }
 
         /* Round shapes read smaller than square ones at the same size, so
@@ -133,23 +131,16 @@
             padding: 7px;
         }
 
-        .section.wrap-flow {
+        .section-text p > span:first-child {
             display: block;
+            font-size: 1.08em;
+            margin-bottom: 4px;
         }
 
-        .section.wrap-flow::after {
-            content: "";
-            display: block;
-            clear: both;
-        }
-
-        .section.wrap-flow img {
-            float: left;
-            margin: 0 22px 10px 0;
-        }
-
-        .section.wrap-flow .section-text {
-            display: block;
+        @media (max-width: 768px) {
+            .focus-grid {
+                grid-template-columns: minmax(0, 1fr);
+            }
         }
 
         .section-title { font-weight: 700; }
