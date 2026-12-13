@@ -155,7 +155,6 @@
             }
         }
 
-        .section-title { font-weight: 700; }
         .red    { color: var(--cat-compression); font-weight: 600; }
         .orange { color: var(--cat-optimization); font-weight: 600; }
         .green  { color: var(--cat-distributed); font-weight: 600; }
