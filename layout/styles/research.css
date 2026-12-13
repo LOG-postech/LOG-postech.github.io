@@ -56,7 +56,7 @@
         }
 
         .focus-questions li + li {
-            margin-top: 6px;
+            margin-top: 10px;
         }
 
         .focus-questions li::before {
@@ -70,17 +70,26 @@
             width: 6px;
         }
 
+        .focus-questions + .selected-work {
+            margin-top: var(--para-gap);
+        }
+
         .focus-q {
             color: var(--color-heading);
             font-weight: 600;
         }
 
+        /* "Selected work", then the papers as chips */
         .selected-work {
-            margin-top: var(--para-gap);
+            align-items: baseline;
+            display: flex;
+            flex-wrap: wrap;
+            gap: 4px 10px;
             padding-bottom: var(--heading-gap);
         }
 
-        .selected-work a {
+        .selected-label {
+            color: var(--color-heading);
             font-weight: 500;
         }
 

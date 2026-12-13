@@ -1,8 +1,8 @@
 <h2>Research Focus</h2>
 <p class="research-intro">
-    We focus on making large-scale AI models fast to train and efficient to run.
-    <span class="green">Distributed Optimization</span> trains them efficiently across many devices,
-    and <span class="red">Model Optimization</span> makes the models themselves smaller and faster.
+    We study optimization as the foundation for making large-scale AI efficient:
+    <span class="green">Distributed Optimization</span> for how models are trained across many devices,
+    and <span class="red">Model Optimization</span> for how they are compressed for deployment.
 </p>
 <div class="focus-grid">
 
@@ -23,11 +23,7 @@
                 <li><span class="focus-q">How can devices stop waiting for each other?</span> Asynchronous algorithms that remain stable despite stale gradients and parameters.</li>
                 <li><span class="focus-q">How should training adapt when devices differ?</span> Strategies that balance heterogeneous compute while keeping global convergence on track.</li>
             </ul>
-            <p class="selected-work">Selected work:
-                <a href="https://www.arxiv.org/abs/2602.03515v2" target="_blank" rel="noopener">Basis Rotation</a>,
-                <a href="https://arxiv.org/abs/2611.11238" target="_blank" rel="noopener">FRESCO</a>,
-                <a href="https://arxiv.org/abs/2602.18181" target="_blank" rel="noopener">SeedFlood</a>
-            </p>
+            <p class="selected-work"><span class="selected-label">Selected work</span> <span class="paper-tag"><a href="https://www.arxiv.org/abs/2602.03515v2" target="_blank" rel="noopener">Basis Rotation</a><a href="https://arxiv.org/abs/2611.11238" target="_blank" rel="noopener">FRESCO</a><a href="https://arxiv.org/abs/2602.18181" target="_blank" rel="noopener">SeedFlood</a></span></p>
         </div>
     </div>
 </div>
@@ -38,21 +34,18 @@
     <img src="research_focus/opt-compression.svg?v=16" alt="Model Optimization">
     <div class="section-text">
         <p>
-            As AI models become larger and more computationally demanding, compression is essential for making them practical and sustainable.
-            We develop optimization methods that reduce training and inference costs while preserving model performance.
-            Our work focuses on extreme compression across the AI model lifecycle.
+            As AI models grow larger and more computationally demanding, compression has become essential for making them practical and sustainable to deploy.
+            Yet aggressive compression tends to erode what makes these models valuable: their generality, their reasoning, their reliability.
+            We approach compression as an optimization problem, developing principled methods that cut the cost of training and inference while keeping the capabilities that matter intact, even at extreme compression levels.
+            We pursue this across a widening range of models, from LLMs to reasoning and diffusion language models.
         </p>
-        <div class="fold-detail">
-            <div class="fold-inner">
-                <div class="fold-item">
-                    <span class="fold-item-title">Extreme Sparsity <span class="paper-tag"><a href="https://arxiv.org/abs/2609.06557" target="_blank" rel="noopener">EMNLP '26</a><a href="https://arxiv.org/abs/2510.01650" target="_blank" rel="noopener">ICLR '26</a><a href="https://arxiv.org/abs/2506.06866" target="_blank" rel="noopener">ICML '25 Spotlight</a><a href="https://arxiv.org/abs/2406.15524" target="_blank" rel="noopener">EMNLP '24</a></span></span>
-                    We push the limits of LLM sparsity through advanced optimization frameworks such as ADMM, aiming for robust generalization even at extreme compression levels.
-                </div>
-                <div class="fold-item">
-                    <span class="fold-item-title">Joint Compression <span class="paper-tag"><a href="https://arxiv.org/abs/2610.02241" target="_blank" rel="noopener">arXiv '26</a></span></span>
-                    We develop unified frameworks that integrate pruning, quantization, and distillation to reduce error accumulation and preserve core model capabilities, including reasoning, in highly compressed states.
-                </div>
-            </div>
+        <div class="focus-more">
+            <p class="focus-lead">Questions we are currently exploring include:</p>
+            <ul class="focus-questions">
+                <li><span class="focus-q">How sparse can a model get?</span> Optimization frameworks such as ADMM that push LLM sparsity to extreme levels while preserving generalization.</li>
+                <li><span class="focus-q">How should compression techniques work together?</span> Unified approaches that combine pruning, quantization, and distillation to limit error accumulation and retain core abilities such as reasoning.</li>
+            </ul>
+            <p class="selected-work"><span class="selected-label">Selected work</span> <span class="paper-tag"><a href="https://arxiv.org/abs/2609.06557" target="_blank" rel="noopener">Hidden in Plain Sight</a><a href="https://arxiv.org/abs/2510.01650" target="_blank" rel="noopener">ELSA</a><a href="https://arxiv.org/abs/2506.06866" target="_blank" rel="noopener">SAFE</a><a href="https://arxiv.org/abs/2406.15524" target="_blank" rel="noopener">Rethinking Pruning</a><a href="https://arxiv.org/abs/2610.02241" target="_blank" rel="noopener">Joint Sparse-Quantization</a></span></p>
         </div>
     </div>
 </div>
