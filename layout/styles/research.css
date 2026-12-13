@@ -9,7 +9,9 @@
             text-transform: none;
             color: var(--color-heading);
             margin-top: var(--section-gap);
-            margin-bottom: var(--heading-gap);
+            margin-bottom: var(--section-gap);
+            padding-bottom: var(--heading-gap);
+            border-bottom: 1px solid var(--rule-color);
         }
 
         h2:first-of-type {
@@ -108,7 +110,20 @@
             display: grid;
             grid-template-columns: repeat(2, minmax(0, 1fr));
             align-items: start;
-            gap: var(--section-gap);
+            column-gap: var(--section-gap);
+        }
+
+        /* Each card's title, icon, text and details sit on rows shared with
+           the card beside it, so both detail lists start at the same height. */
+        .section {
+            display: grid;
+            grid-row: span 4;
+            grid-template-rows: subgrid;
+            row-gap: 0;
+        }
+
+        .section-text {
+            display: contents;
         }
 
         .section img {
@@ -139,6 +154,10 @@
         @media (max-width: 768px) {
             .focus-grid {
                 grid-template-columns: minmax(0, 1fr);
+            }
+
+            .section + .section .area-title {
+                margin-top: var(--section-gap);
             }
         }
 
