@@ -122,7 +122,7 @@
             object-fit: contain;
             border: 1.5px solid var(--img-border);
             border-radius: 6px;
-            margin-bottom: var(--heading-gap);
+            margin: 0 auto var(--heading-gap);
         }
 
         /* Round shapes read smaller than square ones at the same size, so
@@ -131,10 +131,9 @@
             padding: 7px;
         }
 
-        .section-text p > span:first-child {
-            display: block;
+        .area-title {
             font-size: 1.08em;
-            margin-bottom: 4px;
+            margin-bottom: var(--heading-gap);
         }
 
         @media (max-width: 768px) {
