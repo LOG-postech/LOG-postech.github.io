@@ -11,7 +11,7 @@
 #   members: "@hyunjijung"    # optional. tag(s) of members the item is about but does not name:
 #                             #   faces under the date only, nothing in the text
 #   text: >-                  # required. One paragraph of Markdown, starting with its emoji:
-#     🎓 Our [paper](@shin23closer) ... @hyunjijung ...
+#     📜 Our [paper](@shin23closer) ... @hyunjijung ...
 #                             #   [text](@paperkey) links a paper, [text](https://...) any page,
 #                             #   @tag names a lab member (data/members/members.yaml)
 
@@ -24,7 +24,7 @@
 42:
   date: "2026-12"
   text: >-
-    🏆 @sungbinshin and @minkyoungsong have received research grants from the Taejae Research Foundation.
+    🎓 @sungbinshin and @minkyoungsong have received research grants from the Taejae Research Foundation.
 
 41:
   date: "2026-11"
@@ -49,7 +49,7 @@
 38:
   date: "2026-10"
   text: >-
-    🎓 Our [preprint](@kim26seedflood) on decentralized LLM training, SeedFlood, has
+    📜 Our [preprint](@kim26seedflood) on decentralized LLM training, SeedFlood, has
     received a major update, with substantial improvements to its overall presentation,
     analysis, and experimental evaluation.
 
@@ -62,7 +62,7 @@
 36:
   date: "2026-10"
   text: >-
-    🎓 Our [paper](@lee26hardware) on hardware-native sparse-quantization for
+    📜 Our [paper](@lee26hardware) on hardware-native sparse-quantization for
     trillion-scale MoEs is out on arXiv. In this work, we introduce MoESQ, which jointly
     learns semi-structured sparsity and low-precision quantization for MoE experts and
     executes them on Sparse Tensor Cores with a custom grouped sparse GEMM kernel. The
@@ -73,7 +73,7 @@
 35:
   date: "2026-09"
   text: >-
-    🎓 Our [paper](@kim26seedflood) on decentralized training has been accepted to NeurIPS
+    📜 Our [paper](@kim26seedflood) on decentralized training has been accepted to NeurIPS
     2026 Workshop on Collaborative, Open, and Decentralized Training of Foundation
     Models, selected as an oral presentation. In this work, we introduce a novel
     decentralized LLM fine-tuning framework that achieves extreme communication
@@ -83,7 +83,7 @@
   date: "2026-09"
   paper: "@lee26fresco"
   text: >-
-    🎓 Our [paper](@lee26fresco) on asynchronous pipeline parallelism has been accepted to NeurIPS 2026.
+    📜 Our [paper](@lee26fresco) on asynchronous pipeline parallelism has been accepted to NeurIPS 2026.
     In this work, we introduce FRESCO, a new principle for consistency control in
     asynchronous pipelines, which consistently outperforms standard baselines while
     being extremely efficient and theoretically sound.
@@ -91,12 +91,12 @@
 33:
   date: "2026-09"
   text: >-
-    🎓 @namhoonlee is serving as an area chair for ICLR 2027.
+    🧑‍⚖️ @namhoonlee is serving as an area chair for ICLR 2027.
 
 32:
   date: "2026-08"
   text: >-
-    🏆 @hyunjijung, @hyeondojang, and @jinseokchung have been selected for the NRF
+    🎓 @hyunjijung, @hyeondojang, and @jinseokchung have been selected for the NRF
     Research Grant for Master’s and PhD Students.
 
 31:
@@ -109,7 +109,7 @@
 30:
   date: "2026-08"
   text: >-
-    🎓 Our [paper](@jang26hidden) on extreme LLM sparsity has been accepted to EMNLP 2026.
+    📜 Our [paper](@jang26hidden) on extreme LLM sparsity has been accepted to EMNLP 2026.
     In this work, we show that carefully handling the elementary components of pruning
     can already substantially outperform existing pruning methods, even at extreme
     sparsity.
@@ -118,7 +118,7 @@
   date: "2026-08"
   paper: "@jeong26advancing"
   text: >-
-    🎓 Our paper on semiconductor anomaly detection has been accepted to BMVC 2026. In
+    📜 Our paper on semiconductor anomaly detection has been accepted to BMVC 2026. In
     this work, we introduce a semiconductor defect dataset (OASIS) along with
     vision-guided instruction tuning method.
 
@@ -145,7 +145,7 @@
 25:
   date: "2026-07"
   text: >-
-    🏆 @sungbinshin has been selected for the 2026 PhD Excellence Scholarship in Science
+    🎓 @sungbinshin has been selected for the 2026 PhD Excellence Scholarship in Science
     and Engineering.
 
 24:
@@ -157,7 +157,7 @@
 23:
   date: "2026-06"
   text: >-
-    🎓 Our [paper](@park26exploiting) on flatness-based out-of-distribution detection has
+    📜 Our [paper](@park26exploiting) on flatness-based out-of-distribution detection has
     been accepted to ECCV 2026. In this work, we propose FOLD, a lightweight detector
     that leverages feature-Hessian curvature and partial feature normalization to
     improve ID-OOD separability.
@@ -173,7 +173,7 @@
 21:
   date: "2026-05"
   text: >-
-    🎓 Our [paper](@jung26mitigating) on asynchronous pipeline parallelism has been
+    📜 Our [paper](@jung26mitigating) on asynchronous pipeline parallelism has been
     accepted to ICML 2026. In this work, we propose a basis rotation approach to
     effectively address the associated gradient staleness problem.
 
@@ -201,5 +201,5 @@
 17:
   date: "2026-01"
   text: >-
-    🎓 Our [paper](@lee26unseen) on extreme LLM sparsity (ELSA) has been accepted to ICLR
+    📜 Our [paper](@lee26unseen) on extreme LLM sparsity (ELSA) has been accepted to ICLR
     2026.

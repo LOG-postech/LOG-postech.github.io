@@ -30,8 +30,10 @@ Start `text` with the emoji for the item's kind:
 
 | Emoji | Kind |
 |---|---|
-| 🎓 | paper accepted / released |
-| 🏆 | award, fellowship, scholarship |
+| 📜 | paper accepted / released |
+| 🏆 | award: best paper, oral, prize |
+| 🎓 | scholarship, fellowship, student research grant |
+| 🧑‍⚖️ | service: area chair, reviewer |
 | 🤝 | grant or program the lab was selected for |
 | 🧑‍💻 | internship, joining a company |
 | ✈️ | visit, research stay |
@@ -56,7 +58,7 @@ shows their first name (or their `short` name), with their face under the date:
 
 ```yaml
   text: >-
-    🏆 @hyunjijung, @hyeondojang, and @jinseokchung have been selected for the NRF Research Grant.
+    🎓 @hyunjijung, @hyeondojang, and @jinseokchung have been selected for the NRF Research Grant.
 ```
 
 → "Hyunji, Hyeondo, and Jinseok have been selected for …"
@@ -67,7 +69,7 @@ the build fills in the paper's `paper` URL from papers.bib:
 
 ```yaml
   text: >-
-    🎓 Our [paper](@shin23closer) on concept bottleneck models has been accepted to ICML 2023.
+    📜 Our [paper](@shin23closer) on concept bottleneck models has been accepted to ICML 2023.
 ```
 
 For a paper mentioned without a link (no `paper` URL yet), name it in `paper`:
@@ -77,7 +79,7 @@ For a paper mentioned without a link (no `paper` URL yet), name it in `paper`:
   date: "2026-09"
   paper: "@lee26fresco"               # or a list: ["@lee26fresco", "@jang26hidden"]
   text: >-
-    🎓 Our paper on asynchronous pipeline parallelism has been accepted to NeurIPS 2026.
+    📜 Our paper on asynchronous pipeline parallelism has been accepted to NeurIPS 2026.
 ```
 
 Faces appear only from these: the authors of the papers (`paper` first, then
