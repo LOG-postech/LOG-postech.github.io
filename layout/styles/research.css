@@ -182,6 +182,14 @@
             display: contents;
         }
 
+        /* Card text is justified; hyphenation keeps the narrow columns
+           from opening wide gaps between words. */
+        .section-text > p,
+        .focus-questions li {
+            text-align: justify;
+            hyphens: auto;
+        }
+
         .section img {
             display: block;
             background: #fff;
