@@ -7,6 +7,26 @@
 #   caption: ACL 2026 presentation   # required. Hover text and caption in the photo viewer
 #   alt: ...                  # optional. Description for screen readers (default: caption)
 
+54:
+  file: 26_neurips_workshoporal.jpg
+  caption: NeurIPS 2026
+  alt: Jihun presenting his work at NeurIPS 2026 CODEC-FM workshop
+
+53:
+  file: 26_neurips_panel.jpg
+  caption: NeurIPS 2026
+  alt: Namhoon takes part at the panel discussion in NeurIPS 2026 CODEC-FM workshop 
+
+52:
+  file: 26_neurips_poster.jpg
+  caption: NeurIPS 2026
+  alt: Dongyeop presents his work at NeurIPS 2026 main poster session
+
+51:
+  file: 26_neurips_groupphoto.jpg
+  caption: NeurIPS 2026
+  alt: LOG members participating at NeurIPS 2026 taking a group photo at Sydney
+
 50:
   file: 26_jkaia2.jpg
   caption: JKAIA 2026
