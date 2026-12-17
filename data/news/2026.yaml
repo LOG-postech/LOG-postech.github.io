@@ -17,6 +17,7 @@
 
 44:
   date: "2026-12"
+  members: ["@minkyoungsong", "@hyeondojang", "@kwanheelee", "@hyunjijung", "@jinseokchung", "@doyoonkim", "@donghyunoh"]
   text: >-
     📜 Our 5 papers ([SeedFlood](@kim26seedflood), [MoESQ](@lee26hardware), ASQ, CoverPipe, and SCOUT)
     have been accepted to ICLR 2027.
