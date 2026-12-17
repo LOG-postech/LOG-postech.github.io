@@ -210,9 +210,17 @@ def news_faces(people, max_faces):
     html = Markup('<span class="news-people" aria-label="%s" title="%s">') % (names, names)
     for p in shown:
         html += Markup('<a class="member-face" title="%s"%s>%s</a>') % (p["name"], _profile_link(p), _face_img(p))
-    hidden = len(people) - len(shown) - bool(trailing)
-    if hidden and (not trailing or max_faces > 1):
-        html += Markup('<span class="member-face member-face-more">+%d</span>') % hidden
+    rest = people[len(shown): len(people) - bool(trailing)]
+    if rest and (not trailing or max_faces > 1):
+        # The rest are in the page, hidden; +N shows them (layout/scripts/faces.js).
+        for p in rest:
+            html += Markup('<a class="member-face" title="%s"%s data-extra hidden>%s</a>') % (
+                p["name"], _profile_link(p), _face_img(p)
+            )
+        html += Markup(
+            '<button class="member-face member-face-more" type="button" aria-expanded="false"'
+            ' aria-label="Show %d more" data-more="+%d">+%d</button>'
+        ) % (len(rest), len(rest), len(rest))
     if trailing:
         html += Markup('<a class="member-face" title="%s"%s>%s</a>') % (
             trailing["name"], _profile_link(trailing), _face_img(trailing)

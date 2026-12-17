@@ -80,7 +80,8 @@
             background: var(--color-bg);
         }
 
-        a.member-face:hover {
+        a.member-face:hover,
+        .member-face-more:hover {
             box-shadow: 0 0 0 1.5px var(--color-accent);
         }
 
@@ -91,7 +92,15 @@
             object-fit: cover;
         }
 
+        .member-face[hidden] {
+            display: none;
+        }
+
         .member-face-more {
+            border: 0;
+            padding: 0;
+            font-family: inherit;
+            cursor: pointer;
             display: flex;
             align-items: center;
             justify-content: center;
@@ -189,6 +198,7 @@
 {% endblock %}
 {% block scripts %}
 <script>
+{% include "scripts/faces.js" %}
 
     // Keep all current news in the HTML for the home-page sync and no-JS readers.
     (function () {

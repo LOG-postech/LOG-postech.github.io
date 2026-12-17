@@ -87,7 +87,7 @@ linked ones in text order), then people `@tagged` in the text, then the `members
 field, and only for
 current members. Namhoon's portrait is always ordered last; all other members
 keep their relative order. When the group exceeds `faces.max`, reserve the last visible slot for Namhoon
-and place `+N` before him. This does not change publication author order. Alumni tags show the name
+and place `+N` before him. Clicking `+N` shows the hidden faces (`−` hides them again). This does not change publication author order. Alumni tags show the name
 without a face. Nothing is guessed from plain names or links. An unknown tag or
 paper key stops the build with an error.
 
