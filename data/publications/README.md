@@ -30,7 +30,7 @@ chosen.
 | `venue` | text | Required. As printed: `NeurIPS 2026`, `ICML 2026 Workshop on ...`, `arXiv 2026`. |
 | `year` | text | Required. Decides the year heading. |
 | `oral` / `spotlight` | true/false | Adds a highlighted `(Oral)` / `(Spotlight)` after the venue. |
-| `also` | text | Another venue of the same paper: `ICLR 2023 Workshop on ...`. |
+| `also` | text | Another venue of the same paper: `ICLR 2023 Workshop on ...`. Text in `**...**` is highlighted like the Oral note: `... Workshop on ... **(Oral)**`. |
 | `award` | text | Shown highlighted at the end: `CKAIA 2026 Best Paper Award`. An award of the paper's own venue, written without a year (`Best Paper Award`), joins the Oral/Spotlight note instead: `(Oral, Best Paper Award)`. |
 | `is_preprint` | true/false | Listed under **Preprint**, above the years. |
 | `is_previous` | true/false | Listed under **Previous**, below the years (work before the lab). |

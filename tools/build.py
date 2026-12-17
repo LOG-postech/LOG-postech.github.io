@@ -470,7 +470,7 @@ def venue_line(p):
             award = None
         line += ' <span class="spotlight">(%s)</span>' % note
     if p.get("also"):
-        line += "; " + str(escape(p["also"]))
+        line += "; " + str(render_venue(p["also"]))
     if award:
         line += '; <span class="spotlight">%s</span>' % escape(award)
     return Markup(line)
