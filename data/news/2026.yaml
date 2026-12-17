@@ -15,6 +15,12 @@
 #                             #   [text](@paperkey) links a paper, [text](https://...) any page,
 #                             #   @tag names a lab member (data/members/members.yaml)
 
+44:
+  date: "2026-12"
+  text: >-
+    📜 Our 5 papers ([SeedFlood](@kim26seedflood), [MoESQ](@lee26hardware), ASQ, CoverPipe, and SCOUT)
+    have been accepted to ICLR 2027.
+
 43:
   date: "2026-12"
   text: >-
