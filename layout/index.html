@@ -89,6 +89,33 @@
         color: var(--color-heading);
       }
 
+      /* Bullet points under a news item's text (its `points` field) */
+      .news-points {
+        list-style: none;
+        margin: 6px 0 0;
+        padding: 0;
+      }
+
+      .news-points li {
+        position: relative;
+        padding-left: 16px;
+      }
+
+      .news-points li + li {
+        margin-top: 4px;
+      }
+
+      .news-points li::before {
+        content: "";
+        position: absolute;
+        left: 3px;
+        top: 0.8em;
+        width: 5px;
+        height: 5px;
+        border-radius: 50%;
+        background: var(--color-muted);
+      }
+
       .news-mark {
         background-color: var(--color-highlight-bg);
         padding: 2px 5px;
@@ -286,7 +313,7 @@
 {% for n in news.home %}
         <div class="news-item{% if n.pinned %} pinned{% endif %}">
             <span class="news-date">{{ n.date_label }}{{ n.faces }}</span>
-            <span class="news-content">{% if n.pinned %}{{ n.emoji }} <span class="news-mark">{{ n.rest }}</span>{% else %}{{ n.html }}{% endif %}</span>
+            <div class="news-content">{% if n.pinned %}{{ n.emoji }} <span class="news-mark">{{ n.rest }}</span>{% else %}{{ n.html }}{% endif %}{% if n.points %}<ul class="news-points">{% for p in n.points %}<li>{{ p }}</li>{% endfor %}</ul>{% endif %}</div>
         </div>
 
 {% endfor %}

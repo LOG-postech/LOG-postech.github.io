@@ -10,10 +10,35 @@
 #                             #   Remove it when the item is no longer current.
 #   members: "@hyunjijung"    # optional. tag(s) of members the item is about but does not name:
 #                             #   faces under the date only, nothing in the text
+#   points:                   # optional. Bullet points under the text, one line of Markdown each:
+#     - "[SeedFlood](@kim26seedflood): what problem it solves, and how"
 #   text: >-                  # required. One paragraph of Markdown, starting with its emoji:
 #     📜 Our [paper](@shin23closer) ... @hyunjijung ...
 #                             #   [text](@paperkey) links a paper, [text](https://...) any page,
 #                             #   @tag names a lab member (data/members/members.yaml)
+
+45:
+  date: "2026-12"
+  paper: ["@kim26seedflood", "@lee26hardware", "@song27asq", "@jung27coverpipe", "@kim27trust"]
+  text: >-
+    📜 Our 5 papers have been accepted to ICLR 2027.
+  points:
+    - "[SeedFlood](@kim26seedflood): decentralized fine-tuning slows down as models and networks grow,
+      since messages grow with the model. SeedFlood sends only the seeds of zeroth-order gradients,
+      so messages are near-zero in size and reach every client, for global consensus at scale."
+    - "[MoESQ](@lee26hardware): trillion-scale Mixture-of-Experts models are limited by memory,
+      and sparse tensor cores are hard to use without losing quality. MoESQ jointly optimizes
+      hardware-native sparsity and low-precision quantization of the experts, with a custom kernel
+      for fast inference."
+    - "ASQ: sparsification and quantization are usually optimized separately, missing how they interact.
+      ASQ optimizes both jointly with ADMM, using an exact closed-form joint projection, and gives
+      up to 3.2x faster decoding with 2:4 sparsity and INT4."
+    - "CoverPipe: pipeline parallelism is bottlenecked by communication between stages on slow networks,
+      and compressing it to a fixed subspace hurts trainability. CoverPipe keeps each sample's salient
+      features on the critical path and sends the rest asynchronously while links are idle."
+    - "SCOUT: pruning reasoning models changes what they generate, so fixed calibration data stops matching
+      the pruned model. SCOUT prunes with on-policy data from the sparse model itself, keeping each update
+      within a KL trust region."
 
 43:
   date: "2026-12"

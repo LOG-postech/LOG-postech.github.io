@@ -256,7 +256,7 @@ def author_list(field, people, where, faces=True):
 
 # --------------------------------------------------------------------- news
 
-NEWS_KEYS = {"date", "members", "paper", "pinned", "text"}
+NEWS_KEYS = {"date", "members", "paper", "pinned", "points", "text"}
 NEWS_DATE = re.compile(r"^(\d{4})-(\d{2})(?:-(\d{2}))?$")
 # A Markdown link to a paper by its papers.bib key: [paper](@shin23closer).
 PAPER_LINK = re.compile(r"\]\(@([a-z][a-z0-9_]*)\)")
@@ -339,6 +339,18 @@ def load_news(papers_by_key, people):
 
             body = PAPER_LINK.sub(link_paper, body)
 
+            # Bullet points under the text: one line of Markdown each, with the
+            # same paper links and @tags as the text.
+            points = item.get("points") or []
+            if isinstance(points, str) or not isinstance(points, list):
+                fail("%s: points is a list, one item per line starting with -" % where)
+                points = []
+            points = [" ".join(str(pt).split()) for pt in points]
+            for pt in points:
+                for m in BARE_LINK.finditer(pt):
+                    fail("%s: link target %r: write a paper key as (@%s)" % (where, m.group(1), m.group(1)))
+            points = [PAPER_LINK.sub(link_paper, pt) for pt in points]
+
             # Faces: the in-lab authors of those papers, then the members @tagged in
             # the text, in that order.
             faces = []
@@ -350,6 +362,9 @@ def load_news(papers_by_key, people):
                 faces += [p for p in paper["members"] if p not in faces]
             body, tagged = people.resolve(body, where, "short")
             faces += [p for p in tagged if p not in faces]
+            for i, pt in enumerate(points):
+                points[i], tagged = people.resolve(pt, where, "short")
+                faces += [p for p in tagged if p not in faces]
             # Members the item is about but does not name in the text: faces only.
             named = front.get("members") or []
             for t in [named] if isinstance(named, str) else named:
@@ -372,6 +387,7 @@ def load_news(papers_by_key, people):
                 # highlight its text without the emoji.
                 "emoji": LEAD_EMOJI.match(body).group(1) if LEAD_EMOJI.match(body) else "",
                 "rest": render_inline(LEAD_EMOJI.sub("", body, 1)),
+                "points": [render_inline(pt) for pt in points],
                 "faces": news_faces(faces, cfg["faces"]["max"]),
                 "file": path.name,
             })
