@@ -23,22 +23,11 @@
   text: >-
     📜 Our 5 papers have been accepted to ICLR 2027.
   points:
-    - "[SeedFlood](@kim26seedflood): decentralized fine-tuning slows down as models and networks grow,
-      since messages grow with the model. SeedFlood sends only the seeds of zeroth-order gradients,
-      so messages are near-zero in size and reach every client, for global consensus at scale."
-    - "[MoESQ](@lee26hardware): trillion-scale Mixture-of-Experts models are limited by memory,
-      and sparse tensor cores are hard to use without losing quality. MoESQ jointly optimizes
-      hardware-native sparsity and low-precision quantization of the experts, with a custom kernel
-      for fast inference."
-    - "ASQ: sparsification and quantization are usually optimized separately, missing how they interact.
-      ASQ optimizes both jointly with ADMM, using an exact closed-form joint projection, and gives
-      up to 3.2x faster decoding with 2:4 sparsity and INT4."
-    - "CoverPipe: pipeline parallelism is bottlenecked by communication between stages on slow networks,
-      and compressing it to a fixed subspace hurts trainability. CoverPipe keeps each sample's salient
-      features on the critical path and sends the rest asynchronously while links are idle."
-    - "SCOUT: pruning reasoning models changes what they generate, so fixed calibration data stops matching
-      the pruned model. SCOUT prunes with on-policy data from the sparse model itself, keeping each update
-      within a KL trust region."
+    - "[SeedFlood](@kim26seedflood): decentralized LLM fine-tuning with near-zero-size messages."
+    - "[MoESQ](@lee26hardware): hardware-native sparse-quantization for trillion-scale MoEs."
+    - "ASQ: jointly optimized sparsification and quantization of LLMs via ADMM."
+    - "CoverPipe: input-adaptive compression for low-bandwidth pipeline parallelism."
+    - "SCOUT: pruning reasoning models with on-policy data, within a KL trust region."
 
 43:
   date: "2026-12"
