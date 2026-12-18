@@ -17,18 +17,6 @@
 #                             #   [text](@paperkey) links a paper, [text](https://...) any page,
 #                             #   @tag names a lab member (data/members/members.yaml)
 
-45:
-  date: "2026-12"
-  paper: ["@kim26seedflood", "@lee26hardware", "@song27asq", "@jung27coverpipe", "@kim27trust"]
-  text: >-
-    📜 Our 5 papers have been accepted to ICLR 2027.
-  points:
-    - "[SeedFlood](@kim26seedflood): decentralized LLM fine-tuning with near-zero-size messages."
-    - "[MoESQ](@lee26hardware): hardware-native sparse-quantization for trillion-scale MoEs."
-    - "ASQ: jointly optimized sparsification and quantization of LLMs via ADMM."
-    - "CoverPipe: input-adaptive compression for low-bandwidth pipeline parallelism."
-    - "SCOUT: pruning reasoning models with on-policy data, within a KL trust region."
-
 43:
   date: "2026-12"
   text: >-
