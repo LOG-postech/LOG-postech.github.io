@@ -17,6 +17,17 @@
 #                             #   [text](@paperkey) links a paper, [text](https://...) any page,
 #                             #   @tag names a lab member (data/members/members.yaml)
 
+46:
+  date: "2026-12"
+  paper: ["@kim26seedflood", "@lee26hardware", "@song27asq", "@jung27coverpipe", "@kim27trust"]
+  text: >-
+    📜 Our papers have been accepted to ICLR 2027:
+    [SeedFlood](@kim26seedflood) (decentralized training with near-zero communication),
+    [MoESQ](@lee26hardware) (trillion-scale MoE compression),
+    ASQ (constrained optimization for joint compression),
+    CoverPipe (a new communication protocol for pipeline parallelism),
+    and SCOUT (reasoning model pruning).
+
 43:
   date: "2026-12"
   text: >-
