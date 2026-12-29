@@ -5,4 +5,4 @@ show = true             # show the Alumni list
 heading = "Alumni"
 
 [interns]
-heading = "Interns (Winter 2027)"   # say which term, e.g. "Interns (Summer 2027)"
+heading = "Current Interns"

@@ -47,8 +47,7 @@ stays on (MS → PhD) can be in both lists under one tag.
 ## Interns
 
 List the current interns under `interns:`, one name per line, without the
-school. Replace the list when a new term starts, and update `interns.heading`
-in `config.toml` to say which term it is. Leave the list empty to hide the
+school. Replace the list when a new term starts. Leave the list empty to hide the
 section.
 
 ```yaml
@@ -63,6 +62,6 @@ interns:
 |---|---|
 | `alumni.show` | Show the Alumni list |
 | `alumni.heading` | Its heading |
-| `interns.heading` | Heading of the intern list, naming the term |
+| `interns.heading` | Heading of the intern list |
 
 The gallery preview on the Members page is configured in `data/gallery/`.
