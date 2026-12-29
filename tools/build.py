@@ -598,7 +598,13 @@ def load_members():
             fail("members.yaml: %s's photo %s is not in data/members/photos/" % (m.get("name"), m["photo"]))
         members.append(dict(m, alt=m.get("alt", m.get("name")), url=m.get("url")))
     alumni = [dict(a, url=a.get("url"), note=a.get("note", "")) for a in raw.get("alumni", [])]
-    return {"config": cfg, "members": members, "alumni": alumni, "people": People(raw)}
+    # Interns: a plain list of names, shown as they are written.
+    interns = data.get("interns") or []
+    if not isinstance(interns, list) or not all(isinstance(n, str) and n.strip() for n in interns):
+        fail("members.yaml: interns is a list of names (- Jeongyoon Ko)")
+        interns = []
+    return {"config": cfg, "members": members, "alumni": alumni,
+            "interns": [n.strip() for n in interns], "people": People(raw)}
 
 
 # ------------------------------------------------------------------ gallery

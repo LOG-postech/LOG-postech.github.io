@@ -312,12 +312,14 @@
 {% endfor %}
         </ul>
 
-        <h3>Interns</h3>
+{% if members.interns %}
+        <h3>{{ members.config.interns.heading }}</h3>
         <ul class="intern-list">
-            <li>Minsung Kang (POSTECH)</li>
-            <li>Junkyu Park (POSTECH)</li>
-            <li>Wuvin An (POSTECH)</li>
+{% for name in members.interns %}
+            <li>{{ name }}</li>
+{% endfor %}
         </ul>
+{% endif %}
 
         <h3>Gallery</h3>
         <p>We also spend time together on various occasions. For more stories, check out <a href="gallery.html">here</a>!</p>

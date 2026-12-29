@@ -17,6 +17,9 @@
 #     name: Jaehyeon Jeong      # required
 #     url: https://...          # optional
 #     note: (MS 2026 → ETRI)    # optional. Shown after the name
+#
+# interns:                      # current interns only: a list of names, no tags
+#   - Jeongyoon Ko
 
 members:
 
@@ -98,6 +101,12 @@ members:
     name: Yuchan Kim
     photo: yuchankim.jpg
     position: MS Student
+
+interns:
+  - Jeongyoon Ko
+  - Seonghoon Park
+  - Junho So
+  - Eunseo Song
 
 alumni:
 
