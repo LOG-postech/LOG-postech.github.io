@@ -25,8 +25,8 @@
     [SeedFlood](@kim26seedflood) (decentralized training with near-zero communication),
     [MoESQ](@lee26hardware) (trillion-scale MoE compression),
     ASQ (constrained optimization for joint compression),
-    CoverPipe (a new communication protocol for pipeline parallelism),
-    and SCOUT (reasoning model pruning).
+    [CoverPipe](@jung27coverpipe) (a new communication protocol for pipeline parallelism),
+    and [SCOUT](@kim27trust) (reasoning model pruning).
 
 43:
   date: "2026-12"
