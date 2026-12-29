@@ -136,7 +136,9 @@
             gap: 4px;
         }
 
-        .paper-tag a {
+        /* a paper with no link yet is a plain chip */
+        .paper-tag a,
+        .paper-tag span {
             background: #f3f5f9;
             border-radius: 999px;
             color: #4b5563;
